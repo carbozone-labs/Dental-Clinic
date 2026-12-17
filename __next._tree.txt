@@ -1,0 +1,5 @@
+:HL["/Dental-Clinic/_next/static/chunks/0b71-0iq-zjkm.css","style"]
+:HL["/Dental-Clinic/_next/static/media/inter_latin_wght_normal-s.p.420__ss3dhcn3.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Dental-Clinic/_next/static/media/plus_jakarta_sans_latin_wght_normal-s.p.1nsast9qgxif8.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"c9T2u0sp_rcv1r-dCnEwl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
